@@ -1,0 +1,7 @@
+# Ignore credentials
+credentials/
+token.json.old
+
+# Ignore Python cache
+__pycache__/
+*.pyc
